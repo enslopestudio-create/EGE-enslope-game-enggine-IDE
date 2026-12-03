@@ -1,0 +1,1 @@
+using System.Windows; namespace EGE.Editor; public partial class App : Application { }
