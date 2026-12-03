@@ -1,0 +1,10 @@
+.vs/
+**/bin/
+**/obj/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+Build/
+artifacts/
+*.user
+*.suo
